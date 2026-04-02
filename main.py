@@ -72,7 +72,8 @@ def process_directory(directory_path):
             payroll_list.append(extracted_data)
             
     df = pd.DataFrame(payroll_list)
-    df.to_csv("payroll_summary.csv", index=False, sep=';', encoding='utf-8')
+    # df.to_csv("payroll_summary.csv", index=False, sep=';', encoding='utf-8')
+    df.to_excel("payroll_summary.xlsx")
     return df
 
 # Usage example
